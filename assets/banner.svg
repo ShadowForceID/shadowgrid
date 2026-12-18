@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" role="img" aria-label="ShadowGrid - web audit platform">
+  <rect width="1200" height="240" fill="#101316"/>
+  <rect x="0" y="0" width="8" height="240" fill="#B22B22"/>
+  <g font-family="Archivo, Helvetica Neue, Helvetica, Arial, sans-serif" fill="#ECEEEB">
+    <text x="56" y="110" font-size="46" font-weight="700" letter-spacing="10">SHADOWGRID</text>
+    <text x="58" y="146" font-size="14" fill="#98A09B" letter-spacing="3">WEB AUDIT / VULNERABILITY ASSESSMENT / BLUE TEAM REPORT</text>
+  </g>
+  <g font-family="Archivo, Helvetica Neue, Helvetica, Arial, sans-serif" fill="#98A09B" font-size="12" letter-spacing="2" text-anchor="end">
+    <text x="1144" y="108">SHADOWFORCE.ID</text>
+    <text x="1144" y="130">22 MODULES</text>
+  </g>
+  <line x1="56" y1="172" x2="1144" y2="172" stroke="#2A3136" stroke-width="1"/>
+</svg>
